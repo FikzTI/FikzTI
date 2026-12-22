@@ -3,7 +3,7 @@
 <!-- ============================================== -->
 
 <div align="center">
-<img src="https://vercel.app" width="100%" alt="Fikrii Abdillah Khoiristi Banner" />
+<img src="./GIF/code.gif" width="100%" alt="Fikrii Abdillah Khoiristi Banner" />
 
 <h1>Hello, &lt;coders/&gt;! 👋</h1>
 
@@ -65,7 +65,7 @@ web programming, and database management.
 ## 🏆 GitHub Achievements
 
 <div align="center">
-<img src="https://vercel.app" alt="GitHub Trophies" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=FikzTI&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&margin-h=4" alt="GitHub Trophies" width="100%" />
 </div>
 
 
@@ -320,17 +320,13 @@ HTML                     1 repo              ████░░░░░░░�
 <!-- 13. CONTRIBUTION SNAKE                          -->
 <!-- ============================================== -->
 
-<!-- ============================================== -->
-<!-- 13. CONTRIBUTION SNAKE                          -->
-<!-- ============================================== -->
-
 ## 🐍 GitHub Contribution Activity
 
 <div align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-<source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
-<img src="https://githubusercontent.com" alt="GitHub Contribution Snake Animation" width="100%" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FikzTI/FikzTI/output/github-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FikzTI/FikzTI/output/github-snake.svg" />
+<img src="https://raw.githubusercontent.com/FikzTI/FikzTI/output/github-snake.svg" alt="GitHub Contribution Snake Animation" width="100%" />
 </picture>
 </div>
 

@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Personal metrics
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@3.10.0
         with:
           filename: metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
