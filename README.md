@@ -59,18 +59,7 @@ web programming, and database management.
 ---
 
 <!-- ============================================== -->
-<!-- 04. TROPHIES                                   -->
-<!-- ============================================== -->
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=FikzTI&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&margin-h=4" alt="GitHub Trophies" width="100%" />
-</div>
-
-
-<!-- ============================================== -->
-<!-- 05. LANGUAGES AND TOOLS                        -->
+<!-- 04. LANGUAGES AND TOOLS                        -->
 <!-- ============================================== -->
 
 ## 🛠️ Languages and Tools
@@ -148,25 +137,7 @@ web programming, and database management.
 ---
 
 <!-- ============================================== -->
-<!-- 07. ACTIVITY GRAPH                             -->
-<!-- ============================================== -->
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=FikzTI&theme=tokyo-night&hide_border=true&area=true"
-    alt="GitHub Activity Graph"
-    width="100%"
-  />
-
-</div>
-
----
-
-<!-- ============================================== -->
-<!-- 08. GITHUB STREAK                              -->
+<!-- 07. GITHUB STREAK                              -->
 <!-- ============================================== -->
 
 ## 🔥 Contribution Streak
